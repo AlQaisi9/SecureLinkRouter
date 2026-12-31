@@ -1,10 +1,10 @@
 # Secure Link Router
 
-**Does your banking or government app only work inside Samsung Secure Folder?** If you use temporary root on a Galaxy phone, you may still find that tapping a link in a browser, email or message opens the copy in your main profile.
+**Secure Link Router opens supported deep links in Samsung Secure Folder.** A deep link takes you from one app straight into another, such as when you tap a link on a government website and it opens an identity app.
 
-I built Secure Link Router because I ran into this problem on my own phone. It lets you choose the apps that need Secure Folder and open supported links directly in the working copy. You can also choose a profile each time you tap a link.
+I built this LSPosed module because I use temporary root on my Galaxy. Some banking and government apps only work for me inside Secure Folder, but tapping a deep link in my browser kept opening the copy in my main profile.
 
-For example, select your banking app under **Destination apps** and choose **Prefer Secure Folder**. Supported links to that app will open in Secure Folder, while links to other apps follow your usual Android settings.
+Select the apps you want to open in Secure Folder. You can send their deep links there automatically or choose a profile each time. Links to unselected apps open as usual.
 
 **The app must already work in Secure Folder.** Secure Link Router changes where a link opens. Each app still runs its own security checks, and some sign-in or payment flows may not work across profiles.
 
