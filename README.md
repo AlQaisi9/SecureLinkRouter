@@ -8,9 +8,7 @@ Select the apps you want to open in Secure Folder. You can send their deep links
 
 **The app must already work in Secure Folder.** Secure Link Router changes where a link opens. Each app still runs its own security checks, and some sign-in or payment flows may not work across profiles.
 
-**[Download the v1.0.1 APK](https://github.com/AlQaisi9/SecureLinkRouter/releases/download/v1.0.1/SecureLinkRouter-v1.0.1.apk)** · [All releases](https://github.com/AlQaisi9/SecureLinkRouter/releases)
-
-**Moving from v1.0?** The LSPosed listing uses a new app ID. Save a note of your selected apps, disable the old module and uninstall it before installing this version. Select your apps again after setup. Do not enable both copies.
+**[Download the v1.0 APK](https://github.com/AlQaisi9/SecureLinkRouter/releases/download/v1.0/SecureLinkRouter-v1.0.apk)** · [All releases](https://github.com/AlQaisi9/SecureLinkRouter/releases)
 
 ## Before you install
 
@@ -23,7 +21,7 @@ This module runs inside Android’s system process. Only use it if you know how 
 
 ## Set up in five steps
 
-1. Download **SecureLinkRouter-v1.0.1.apk** above and install it in your main profile.
+1. Download **SecureLinkRouter-v1.0.apk** above and install it in your main profile.
 2. Open your module manager and enable **Secure Link Router**.
 3. Select **System Framework** in the scope list. Individual apps and browsers do not need to be selected there.
 4. Use your framework’s **soft restart** option to load the module. Save open work first. A full reboot can remove temporary root.
