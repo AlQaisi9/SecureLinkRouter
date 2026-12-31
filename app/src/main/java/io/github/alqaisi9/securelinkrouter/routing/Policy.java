@@ -1,4 +1,4 @@
-package dev.securelinkrouter.routing;
+package io.github.alqaisi9.securelinkrouter.routing;
 import java.util.*;
 public final class Policy {
  private static final Set<String> BLOCK=new HashSet<>(Arrays.asList(

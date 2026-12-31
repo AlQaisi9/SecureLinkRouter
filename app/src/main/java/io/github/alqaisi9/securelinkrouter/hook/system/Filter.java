@@ -1,8 +1,8 @@
-package dev.securelinkrouter.hook.system;
+package io.github.alqaisi9.securelinkrouter.hook.system;
 import android.content.*;
 import android.content.pm.PackageManager;
 import java.util.*;
-import dev.securelinkrouter.*;
+import io.github.alqaisi9.securelinkrouter.*;
 
 public final class Filter {
  private static volatile Set<String> allowed=Collections.emptySet();

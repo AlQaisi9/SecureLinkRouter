@@ -1,4 +1,4 @@
-package dev.securelinkrouter.ui.preferences;
+package io.github.alqaisi9.securelinkrouter.ui.preferences;
 import android.app.*;
 import android.graphics.drawable.*;
 import android.graphics.Typeface;
@@ -10,7 +10,7 @@ import android.view.*;
 import android.widget.*;
 import android.text.*;
 import java.util.*;
-import dev.securelinkrouter.*;
+import io.github.alqaisi9.securelinkrouter.*;
 
 public final class Picker extends Activity {
  private final List<ApplicationInfo> apps=new ArrayList<>(),shown=new ArrayList<>();

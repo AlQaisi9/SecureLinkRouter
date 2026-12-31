@@ -1,4 +1,4 @@
-package dev.securelinkrouter.ui.chooser;
+package io.github.alqaisi9.securelinkrouter.ui.chooser;
 import android.app.*;
 import android.content.pm.*;
 import android.content.res.Configuration;
@@ -7,7 +7,7 @@ import android.view.*;
 import android.widget.*;
 import android.graphics.*;
 import android.graphics.drawable.*;
-import dev.securelinkrouter.*;
+import io.github.alqaisi9.securelinkrouter.*;
 
 public final class Choice extends Activity {
  private ResultReceiver answer;

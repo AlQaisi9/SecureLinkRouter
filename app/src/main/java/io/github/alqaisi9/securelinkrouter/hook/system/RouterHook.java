@@ -1,13 +1,13 @@
-package dev.securelinkrouter.hook.system;
+package io.github.alqaisi9.securelinkrouter.hook.system;
 
 import android.content.*;
 import android.content.pm.*;
 import android.os.*;
 import de.robv.android.xposed.*;
 import de.robv.android.xposed.callbacks.XC_LoadPackage;
-import dev.securelinkrouter.Mode;
-import dev.securelinkrouter.profiles.Folder;
-import dev.securelinkrouter.routing.*;
+import io.github.alqaisi9.securelinkrouter.Mode;
+import io.github.alqaisi9.securelinkrouter.profiles.Folder;
+import io.github.alqaisi9.securelinkrouter.routing.*;
 
 public final class RouterHook implements IXposedHookLoadPackage {
  private static volatile boolean logged;

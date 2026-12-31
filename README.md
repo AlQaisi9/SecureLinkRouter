@@ -8,20 +8,22 @@ Select the apps you want to open in Secure Folder. You can send their deep links
 
 **The app must already work in Secure Folder.** Secure Link Router changes where a link opens. Each app still runs its own security checks, and some sign-in or payment flows may not work across profiles.
 
-**[Download the v1.0 APK](https://github.com/AlQaisi9/SecureLinkRouter/releases/download/v1.0/SecureLinkRouter-v1.0.apk)** · [All releases](https://github.com/AlQaisi9/SecureLinkRouter/releases)
+**[Download the v1.0.1 APK](https://github.com/AlQaisi9/SecureLinkRouter/releases/download/v1.0.1/SecureLinkRouter-v1.0.1.apk)** · [All releases](https://github.com/AlQaisi9/SecureLinkRouter/releases)
+
+**Moving from v1.0?** The LSPosed listing uses a new app ID. Save a note of your selected apps, disable the old module and uninstall it before installing this version. Select your apps again after setup. Do not enable both copies.
 
 ## Before you install
 
 - You need a **rooted Samsung Galaxy** with Secure Folder already set up and working. This module cannot enable or repair Secure Folder.
-- You need a working **Vector or compatible LSPosed framework** that supports legacy Xposed modules and System Framework hooks.
+- You need a working **LSPosed installation or a compatible framework such as Vector** that supports legacy Xposed modules and System Framework hooks.
 - Install the app you want to open in **both** your main profile and Secure Folder. Each copy must support the link.
-- The APK requires Android 14 or newer. Testing focused on Samsung Android 16 with Vector 2.2. Other Android and One UI versions may behave differently.
+- The APK requires Android 14 or newer. Testing focused on Samsung Android 16 with Vector 2.2. LSPosed itself has not been independently tested. Other Android and One UI versions may behave differently.
 
 This module runs inside Android’s system process. Only use it if you know how to disable a module through your framework should it cause problems.
 
 ## Set up in five steps
 
-1. Download **SecureLinkRouter-v1.0.apk** above and install it in your main profile.
+1. Download **SecureLinkRouter-v1.0.1.apk** above and install it in your main profile.
 2. Open your module manager and enable **Secure Link Router**.
 3. Select **System Framework** in the scope list. Individual apps and browsers do not need to be selected there.
 4. Use your framework’s **soft restart** option to load the module. Save open work first. A full reboot can remove temporary root.

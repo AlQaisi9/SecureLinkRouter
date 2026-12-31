@@ -1,11 +1,11 @@
-package dev.securelinkrouter;
+package io.github.alqaisi9.securelinkrouter;
 import android.content.*;
 import android.content.pm.*;
 import java.util.*;
 import static android.content.pm.PackageManager.*;
 
 public final class Mode {
- public static final String PKG="dev.securelinkrouter";
+ public static final String PKG="io.github.alqaisi9.securelinkrouter";
  public static final int OFF=0, ASK=1, AUTO=2;
  private static ComponentName marker(int mode){
   return new ComponentName(PKG,PKG+(mode==ASK?".Ask":".Auto"));

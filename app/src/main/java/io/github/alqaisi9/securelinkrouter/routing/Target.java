@@ -1,4 +1,4 @@
-package dev.securelinkrouter.routing;
+package io.github.alqaisi9.securelinkrouter.routing;
 import android.content.*;
 import android.content.pm.*;
 import android.os.UserHandle;

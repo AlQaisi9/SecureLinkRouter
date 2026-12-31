@@ -1,13 +1,13 @@
-package dev.securelinkrouter.hook.system;
+package io.github.alqaisi9.securelinkrouter.hook.system;
 
 import android.content.*;
 import android.content.pm.*;
 import android.os.*;
 
 
-import dev.securelinkrouter.Mode;
-import dev.securelinkrouter.profiles.Folder;
-import dev.securelinkrouter.routing.*;
+import io.github.alqaisi9.securelinkrouter.Mode;
+import io.github.alqaisi9.securelinkrouter.profiles.Folder;
+import io.github.alqaisi9.securelinkrouter.routing.*;
 
 public final class Router {
  private static final ComponentName UI=new ComponentName(Mode.PKG,Mode.PKG+".ui.chooser.Choice");

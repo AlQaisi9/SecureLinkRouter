@@ -1,19 +1,19 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.securelinkrouter" android:versionCode="10" android:versionName="1.0">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.alqaisi9.securelinkrouter" android:versionCode="11" android:versionName="1.0.1">
  <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="36"/>
  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
  <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
- <permission android:name="dev.securelinkrouter.SYNC" android:protectionLevel="signature"/>
- <uses-permission android:name="dev.securelinkrouter.SYNC"/>
+ <permission android:name="io.github.alqaisi9.securelinkrouter.SYNC" android:protectionLevel="signature"/>
+ <uses-permission android:name="io.github.alqaisi9.securelinkrouter.SYNC"/>
  <application android:allowBackup="false" android:label="Secure Link Router" android:icon="@drawable/icon" android:theme="@android:style/Theme.Material.Light.NoActionBar">
   <meta-data android:name="xposedmodule" android:value="true"/>
-  <meta-data android:name="xposeddescription" android:value="Choose where supported links open on Samsung devices."/>
+  <meta-data android:name="xposeddescription" android:value="Open deep links in Samsung Secure Folder automatically or choose a profile each time."/>
   <meta-data android:name="xposedminversion" android:value="82"/>
   <meta-data android:name="xposedscope" android:resource="@array/scope"/>
   <activity android:name=".ui.preferences.Settings" android:exported="true">
    <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
    <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="de.robv.android.xposed.category.MODULE_SETTINGS"/></intent-filter>
   </activity>
-  <activity android:name=".ui.chooser.Choice" android:theme="@style/Sheet" android:exported="true" android:excludeFromRecents="true" android:taskAffinity="dev.securelinkrouter.choice" android:noHistory="true"/>
+  <activity android:name=".ui.chooser.Choice" android:theme="@style/Sheet" android:exported="true" android:excludeFromRecents="true" android:taskAffinity="io.github.alqaisi9.securelinkrouter.choice" android:noHistory="true"/>
   <receiver android:name=".Destinations" android:exported="false"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter></receiver>
   <activity android:name=".ui.preferences.Picker" android:exported="false"/>
   <activity-alias android:name=".Filtered" android:targetActivity=".ui.preferences.Settings" android:enabled="false" android:exported="false"/>

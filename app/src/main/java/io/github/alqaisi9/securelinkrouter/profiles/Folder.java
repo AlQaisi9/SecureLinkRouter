@@ -1,4 +1,4 @@
-package dev.securelinkrouter.profiles;
+package io.github.alqaisi9.securelinkrouter.profiles;
 import android.app.KeyguardManager;
 import android.content.Context;
 import android.os.*;

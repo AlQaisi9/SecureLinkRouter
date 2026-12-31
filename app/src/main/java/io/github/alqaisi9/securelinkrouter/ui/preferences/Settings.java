@@ -1,4 +1,4 @@
-package dev.securelinkrouter.ui.preferences;
+package io.github.alqaisi9.securelinkrouter.ui.preferences;
 
 import android.app.Activity;
 import android.content.*;
@@ -8,7 +8,7 @@ import android.graphics.drawable.*;
 import android.os.Bundle;
 import android.view.*;
 import android.widget.*;
-import dev.securelinkrouter.*;
+import io.github.alqaisi9.securelinkrouter.*;
 
 public final class Settings extends Activity {
  private int bg,panel,ink,muted,blue,line;

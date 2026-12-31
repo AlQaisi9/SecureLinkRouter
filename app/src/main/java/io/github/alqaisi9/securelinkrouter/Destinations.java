@@ -1,4 +1,4 @@
-package dev.securelinkrouter;
+package io.github.alqaisi9.securelinkrouter;
 import android.content.*;
 import android.content.pm.PackageManager;
 import java.util.*;
