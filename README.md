@@ -1,8 +1,12 @@
 # Secure Link Router
 
-Open links in the copy of an app inside **Samsung Secure Folder**, or choose a profile each time you tap a link.
+**Does your banking or government app only work inside Samsung Secure Folder?** If you use temporary root on a Galaxy phone, you may still find that tapping a link in a browser, email or message opens the copy in your main profile.
 
-For example, if you use two Amazon Shopping accounts, you can send shopping links to Secure Folder while leaving links to other apps in your main profile.
+I built Secure Link Router because I ran into this problem on my own phone. It lets you choose the apps that need Secure Folder and open supported links directly in the working copy. You can also choose a profile each time you tap a link.
+
+For example, select your banking app under **Destination apps** and choose **Prefer Secure Folder**. Supported links to that app will open in Secure Folder, while links to other apps follow your usual Android settings.
+
+**The app must already work in Secure Folder.** Secure Link Router changes where a link opens. Each app still runs its own security checks, and some sign-in or payment flows may not work across profiles.
 
 **[Download the v1.0 APK](https://github.com/AlQaisi9/SecureLinkRouter/releases/download/v1.0/SecureLinkRouter-v1.0.apk)** · [All releases](https://github.com/AlQaisi9/SecureLinkRouter/releases)
 
